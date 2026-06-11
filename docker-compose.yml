@@ -7,8 +7,8 @@ services:
       context: .
       dockerfile: Dockerfile
       target: runtime
-    image: abstention-api:latest
-    container_name: abstention-api
+    image: trustnet-api:latest
+    container_name: trustnet-api
     ports:
       - "5000:5000"
     volumes:
@@ -32,7 +32,7 @@ services:
   # ── Frontend (nginx static file server) ───────────────────────────────────
   frontend:
     image: nginx:alpine
-    container_name: abstention-frontend
+    container_name: trustnet-frontend
     ports:
       - "8080:80"
     volumes:

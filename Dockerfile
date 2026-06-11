@@ -1,5 +1,5 @@
 """
-Dockerfile — Agentic Abstention Governance API
+Dockerfile — TrustNet API
 ================================================
 Multi-stage build for the Flask prediction API.
 
@@ -8,13 +8,13 @@ Stage 2: Runtime — copy only what's needed for serving
 
 Usage:
     # Build
-    docker build -t abstention-api:latest .
+    docker build -t trustnet-api:latest .
 
     # Run (requires trained model + data/model_metadata.json to be mounted)
     docker run -p 5000:5000 \
         -v $(pwd)/abstention_model.pth:/app/abstention_model.pth:ro \
         -v $(pwd)/data/model_metadata.json:/app/data/model_metadata.json:ro \
-        abstention-api:latest
+        trustnet-api:latest
 """
 
 # ── Stage 1: dependency builder ───────────────────────────────────────────────

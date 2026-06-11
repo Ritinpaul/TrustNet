@@ -1,6 +1,6 @@
 # Future Enhancements — Production Readiness Roadmap
 
-A comprehensive list of improvements to take the Abstention Classifier from a research prototype to a production-grade fraud detection system.
+A comprehensive list of improvements to take TrustNet from a research prototype to a production-grade fraud detection system.
 
 ---
 

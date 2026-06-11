@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛡️ Risk-Aware Deep Learning with Abstention Mechanism
+# 🛡️ TrustNet
 
 ### *"I Don't Know" is a Valid Answer*
 
@@ -69,7 +69,7 @@ Where `α = 0.3` controls the cost of abstaining — lower values allow the mode
 ## 📂 Project Structure
 
 ```
-abstention/
+trustnet/
 ├── data/
 │   └── creditcard.csv              # Dataset (not included — see Setup)
 ├── src/
@@ -120,8 +120,8 @@ abstention/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/<your-username>/abstention.git
-cd abstention
+git clone https://github.com/<your-username>/trustnet.git
+cd trustnet
 ```
 
 ### 2. Create Virtual Environment
@@ -347,11 +347,11 @@ See [`enhancements.md`](enhancements.md) for a comprehensive production readines
 If you use this work, please cite:
 
 ```bibtex
-@misc{abstention2026,
-  title={Risk-Aware Deep Learning with Abstention Mechanism for Fraud Detection},
+@misc{trustnet2026,
+  title={TrustNet: Risk-Aware Deep Learning with Abstention Mechanism for Fraud Detection},
   author={Your Name},
   year={2026},
-  url={https://github.com/<your-username>/abstention}
+  url={https://github.com/<your-username>/trustnet}
 }
 ```
 
@@ -365,6 +365,6 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 <div align="center">
 
-**Built with ❤️ using PyTorch**
+**TrustNet — Built with ❤️ using PyTorch**
 
 </div>
